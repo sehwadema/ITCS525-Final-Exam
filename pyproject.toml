@@ -1,0 +1,28 @@
+[project]
+name = "calculator-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tshewang Dema", email = "sehwadema@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "asteval>=1.0.10",
+    "fastapi[standard]>=0.165.2",
+    "mysql-connector-python",
+    "sqlalchemy",
+    "sqlmodel>=0.0.50",
+]
+
+[project.scripts]
+calculator-server = "calculator_server:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
